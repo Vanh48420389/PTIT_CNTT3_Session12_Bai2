@@ -1,0 +1,26 @@
+---
+Prompt sử dụng để sinh tài liệu SRS:
+---
+Đóng vai là một Senior Business Analyst. Dựa trên tài liệu Phân tích Nghiệp vụ eKYC của ABC Bank ở Bài 01, hãy viết tài liệu Software Requirements Specification (SRS) chính thức để bàn giao cho đội ngũ Development và QA.
+Yêu cầu cấu trúc tài liệu bắt buộc như sau:
+
+Phần 1: Introduction (Giới thiệu chung)
+- Purpose (Mục đích tài liệu).
+- Scope (Phạm vi hệ thống eKYC).
+- Definitions, Acronyms (Các thuật ngữ như eKYC, OCR, Liveness Check...).
+
+Phần 2: Overall Description (Mô tả tổng quan)
+- Product Perspective (Góc nhìn sản phẩm).
+- User Classes and Characteristics (Đặc điểm người dùng).
+- Constraints (Các giới hạn về luật pháp, công nghệ).
+
+Phần 3: Specific Functional Requirements (Yêu cầu chức năng chi tiết)
+- Phải bao gồm các module: Đăng ký tài khoản, Upload & Đọc CCCD (OCR), Xác thực khuôn mặt, Kích hoạt tài khoản.
+
+Phần 4: Non-Functional Requirements (Yêu cầu phi chức năng)
+- Phải chỉ rõ các tiêu chuẩn về: Security (Bảo mật dữ liệu cá nhân), Performance (Thời gian phản hồi API), Availability (Tính sẵn sàng của hệ thống).
+
+Phần 5: Visual Diagram (Sơ đồ trực quan)
+- Sinh mã Mermaid để vẽ Use Case Diagram mô tả luồng thao tác của User và System. Đảm bảo mã Mermaid rõ ràng và có thể dễ dàng render thành ảnh.
+
+Vui lòng trình bày tài liệu theo định dạng Markdown rõ ràng, chuyên nghiệp.

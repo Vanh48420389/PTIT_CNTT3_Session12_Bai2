@@ -1,0 +1,36 @@
+graph TD
+    %% Actors
+    Actor_KhachHang([KhachHang])
+    Actor_eKYC([eKYC Engine])
+    Actor_Core([Core Banking])
+    Actor_CMS([CMS])
+    Actor_Notification([Notification System])
+
+    %% Use Cases
+    UC1(Dang ky & Xac thuc SDT)
+    UC2(Chup anh & OCR CCCD)
+    UC3(Quet khuon mat & Liveness)
+    UC4(Bo sung thong tin & Danh gia rui ro)
+    UC5(Tao tai khoan & Phat hanh the)
+
+    %% Khach Hang tuong tac
+    Actor_KhachHang --> UC1
+    Actor_KhachHang --> UC2
+    Actor_KhachHang --> UC3
+    Actor_KhachHang --> UC4
+
+    %% He thong tuong tac
+    UC1 -->|Gui OTP| Actor_Notification
+    UC1 -->|Kiem tra SĐT duy nhat| Actor_Core
+
+    UC2 -->|Trich xuat OCR & Kiem tra fake| Actor_eKYC
+
+    UC3 -->|So khop khuon mat & Liveness| Actor_eKYC
+
+    UC4 -->|Check AML/Blacklist| Actor_Core
+
+    UC4 -->|Pass all rules| UC5
+
+    UC5 -->|Tao CIF & Account Auto| Actor_Core
+    UC5 -->|Phat hanh The phi vat ly| Actor_CMS
+    UC5 -->|Gui thong bao thanh cong| Actor_Notification
